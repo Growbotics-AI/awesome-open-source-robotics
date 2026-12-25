@@ -225,6 +225,9 @@ Standardized benchmarks and evaluation frameworks for robotics research.
 - **[CALVIN](https://github.com/mees/calvin)**
   Language-conditioned manipulation benchmark for long-horizon tasks
 
+- **[qnsai-constraint-bench](https://github.com/ofraMesseJ/qnsai-constraint-bench)**
+  Zero-dependency Rust neuro-symbolic safety-envelope constraint verifier and benchmark with C-ABI FFI and ROS 2 wrapper
+
 ## Datasets
 
 Training datasets for robot learning and research.
