@@ -191,6 +191,9 @@ AI models for robotics and embodied intelligence.
 
 Physics simulators and virtual environments for robotics development and testing.
 
+- **[BotsTest AI Lab](https://ai.botstest.com/)**
+  Zero-install browser robotics simulation workbench running MuJoCo 4.2.0 WASM & Rapier3D across 74 official Menagerie robots with 3-tier verified tasks
+
 - **[GENESIS](https://github.com/Genesis-Embodied-AI/Genesis)**
   World's fastest physics engine: 43M FPS for embodied AI learning
 
